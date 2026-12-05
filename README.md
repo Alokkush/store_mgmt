@@ -60,7 +60,6 @@ store/
 │   ├── checkin.py               # Stock Check-In (IN) transactions
 │   ├── checkout.py              # Stock Check-Out (OUT) transactions
 │   ├── inventory.py             # Current inventory levels & filtering
-│   ├── inventory_new.py         # Alternate/extended inventory view
 │   ├── reports.py               # General & Line Issue reports + Excel/PDF export
 │   ├── settings.py              # Theme, font size, DB stats, PIN & license settings
 │   └── pin_protection.py        # Startup 6-digit PIN verification dialog
@@ -69,7 +68,6 @@ store/
     ├── color_config.py          # Color palette configuration
     ├── combobox_helper.py       # Enhanced combobox dropdown styling
     ├── custom_combobox.py       # Custom combobox widget
-    ├── custom_dropdown.py       # Custom dropdown widget
     ├── robust_dropdown.py       # Robust searchable dropdown component
     ├── search_combo_final.py    # Searchable combobox implementation
     ├── focus_manager.py         # Global focus & text widget management
