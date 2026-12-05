@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller / Build artifacts
+build/
+dist/
+distribution/
+*.manifest
+
+# Local database and runtime config files
+*.db
+*.sqlite
+*.sqlite3
+.license_config.dat
+.secret_pin_config.dat
+*.dat
+
+# IDE / OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
